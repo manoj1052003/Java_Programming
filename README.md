@@ -7,21 +7,15 @@ It is organized as a simple Eclipse project and covers core programming concepts
 
 ## 📘 About This Repository
 
-This project includes:
-
-- Core Java programming practice  
-- OOP concepts (Classes, Objects, Inheritance, Encapsulation, Polymorphism)  
+This project includes:  
 - Basic algorithms and logic-building programs  
 - Small Java utilities and examples  
 - Beginner-friendly code written using Eclipse IDE  
 
 This repository is ideal for:
 - Beginners learning Java  
-- Students preparing Java fundamentals  
-- Developers practicing object-oriented programming  
-
+- Students preparing Java fundamentals   
 ---
-
 ## 📂 Folder Structure
 
 The typical structure of this project is:
@@ -33,11 +27,8 @@ Java_Programming/
 ├── .classpath
 ├── README.md # (This file)
 └── .gitignore # Ignores build/IDE folders
-
 ---
-
 ## 🚀 How to Run
-
 ### **1. Clone the Repository**
 ```bash
 git clone https://github.com/manoj1052003/Java_Programming.git
@@ -70,13 +61,9 @@ Basic understanding of Java syntax
 
 ✨ Future Additions
 
-More object-oriented programs
-
 Exception handling examples
 
 File handling programs
-
-Collections Framework exercises
 
 Java patterns and utilities
 
