@@ -1,0 +1,21 @@
+﻿ 
+# Eclipse / IDE
+.metadata/
+.settings/
+.project
+.classpath
+
+# Java build
+bin/
+out/
+target/
+build/
+*.class
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+
